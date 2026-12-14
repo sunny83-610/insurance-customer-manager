@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>박미선 FC · 마이금융파트너 원주지점</title>
+<meta name="description" content="내 보장, 제대로 알고 계신가요? 함께 점검해 드릴게요. 박미선 FC 온라인 명함 · 1분 보장 자가진단">
+<meta name="author" content="박미선">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#182738">
+
+<!-- 카카오톡·문자·SNS 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="박미선 FC 온라인 명함">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="박미선 FC · 마이금융파트너 원주지점">
+<meta property="og:description" content="내 보장, 제대로 알고 계신가요? 함께 점검해 드릴게요">
+<meta property="og:url" content="https://sunny83-610.github.io/">
+<meta property="og:image" content="https://sunny83-610.github.io/og-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="박미선 FC 보험 명함 — 마이금융파트너 원주지점">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="박미선 FC · 마이금융파트너 원주지점">
+<meta name="twitter:description" content="내 보장, 제대로 알고 계신가요? 함께 점검해 드릴게요">
+<meta name="twitter:image" content="https://sunny83-610.github.io/og-card.png">
+
+<link rel="canonical" href="https://sunny83-610.github.io/">
+<link rel="apple-touch-icon" href="profile_final2.jpg">
+<link rel="icon" href="profile_final2.jpg">
+<style>
+  :root {
+    --bg: #F4F1EA;
+    --card: #FFFFFF;
+    --hero-bg: linear-gradient(145deg, #182738 0%, #243B53 100%);
+    --hero-text: #FFFFFF;
+    --hero-muted: rgba(255, 255, 255, 0.78);
+    --gold: #D4A857;
+    --gold-soft: #F3DFB3;
+    --text: #1B2430;
+    --text-muted: #626C7A;
+    --surface-soft: #F7F5F0;
+    --border: #E5E1D8;
+    --shadow: 0 12px 32px rgba(24, 39, 56, 0.08);
+    --good: #2F7A5C;
+    --good-bg: #E8F3ED;
+    --warn: #A8641F;
+    --warn-bg: #FBF0E2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111418;
+      --card: #1A1F26;
+      --hero-bg: linear-gradient(145deg, #162231 0%, #203247 100%);
+      --text: #F2F4F7;
+      --text-muted: #9AA3B0;
+      --surface-soft: #222831;
+      --border: #2C3440;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      --good: #7BD3AB;
+      --good-bg: #1D2E27;
+      --warn: #E8B77A;
+      --warn-bg: #2C2620;
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  .wrap {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 18px 16px calc(32px + env(safe-area-inset-bottom));
+  }
+
+  .screen { display: none; }
+  .screen.active { display: block; animation: fade 0.22s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+  /* ---------- namecard ---------- */
+  .namecard {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .hero {
+    background: var(--hero-bg);
+    color: var(--hero-text);
+    padding: 28px 22px 24px;
+    text-align: center;
+  }
+  .company-line {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .avatar-wrap {
+    width: 116px;
+    height: 116px;
+    margin: 0 auto 14px;
+    border-radius: 50%;
+    padding: 3px;
+    background: linear-gradient(135deg, #E8C680, #B88735);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+  }
+  .avatar {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+    background: #2C3E50;
+  }
+  .name-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 8px;
+  }
+  .name {
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+  .role { font-size: 14px; font-weight: 600; color: var(--gold); }
+  .code-badge {
+    display: inline-block;
+    margin-top: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--hero-muted);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  .tagline {
+    margin: 14px auto 0;
+    font-size: 14px;
+    color: var(--hero-muted);
+    max-width: 280px;
+    word-break: keep-all;
+  }
+
+  .actions { padding: 16px 20px 6px; display: flex; flex-direction: column; gap: 8px; }
+  .call-btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; padding: 14px 16px; border-radius: 14px;
+    background: #1D3557; color: #fff; text-decoration: none;
+    font-size: 15px; font-weight: 700;
+    transition: transform 0.1s ease;
+    border: 0; cursor: pointer; font-family: inherit;
+  }
+  .call-btn:active { transform: scale(0.98); }
+  .check-btn {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; padding: 14px 16px; border-radius: 14px;
+    background: linear-gradient(135deg, #E8C680, #C9A055);
+    color: #22303F; text-decoration: none;
+    font-size: 15px; font-weight: 800;
+    transition: transform 0.1s ease;
+    border: 0; cursor: pointer; font-family: inherit;
+  }
+  .check-btn:active { transform: scale(0.98); }
+  .check-sub {
+    margin: 2px 0 0; text-align: center;
+    font-size: 11.5px; color: var(--text-muted);
+  }
+
+  .body { padding: 14px 20px 22px; }
+  .section-label {
+    font-size: 12px; font-weight: 700; color: var(--text-muted);
+    letter-spacing: 0.02em; margin: 14px 0 8px;
+  }
+  .section-label:first-child { margin-top: 4px; }
+
+  .info-list { display: flex; flex-direction: column; gap: 8px; }
+  .info-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; padding: 10px 12px; border-radius: 12px;
+    background: var(--surface-soft);
+  }
+  .info-key { font-size: 12px; color: var(--text-muted); flex-shrink: 0; }
+  .info-val {
+    font-size: 14px; font-weight: 600; text-align: right;
+    word-break: break-all; user-select: text; -webkit-user-select: text;
+  }
+
+  .services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .srv-item {
+    padding: 11px 12px; border-radius: 13px;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+  }
+  .srv-item.tappable {
+    cursor: pointer; position: relative;
+    border-color: rgba(201, 160, 85, 0.5);
+    background: linear-gradient(160deg, rgba(232, 198, 128, 0.16), rgba(232, 198, 128, 0.04));
+  }
+  .srv-item.tappable::after {
+    content: "진단하기 →";
+    display: block; margin-top: 6px;
+    font-size: 11px; font-weight: 800; color: #B88735;
+  }
+  .srv-title { font-size: 13px; font-weight: 700; display: flex; align-items: center; gap: 5px; }
+  .srv-desc { margin-top: 3px; font-size: 11.5px; color: var(--text-muted); word-break: keep-all; }
+
+  .site-foot {
+    margin: 14px 0 0; text-align: center;
+    font-size: 11.5px; color: var(--text-muted); letter-spacing: 0.01em;
+  }
+
+  /* ---------- quiz ---------- */
+  .quiz-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .quiz-head {
+    background: var(--hero-bg);
+    color: #fff;
+    padding: 20px 20px 18px;
+  }
+  .quiz-head .eyebrow {
+    font-size: 11.5px; font-weight: 700; letter-spacing: 0.06em;
+    color: var(--gold); margin: 0 0 6px;
+  }
+  .quiz-head h2 {
+    font-family: 'Hahmlet', 'Pretendard', serif;
+    font-size: 20px; margin: 0 0 6px; letter-spacing: -0.01em;
+  }
+  .quiz-head p { margin: 0; font-size: 12.5px; color: var(--hero-muted); word-break: keep-all; }
+
+  .progress {
+    height: 4px; background: rgba(255,255,255,0.18); border-radius: 999px;
+    margin-top: 14px; overflow: hidden;
+  }
+  .progress > i {
+    display: block; height: 100%; width: 0%;
+    background: linear-gradient(90deg, #E8C680, #C9A055);
+    border-radius: 999px; transition: width 0.25s ease;
+  }
+
+  .quiz-body { padding: 18px 20px 20px; }
+  .q-num { font-size: 12px; font-weight: 800; color: var(--gold); letter-spacing: 0.04em; }
+  .q-title {
+    font-size: 17px; font-weight: 800; margin: 6px 0 2px;
+    letter-spacing: -0.01em; word-break: keep-all;
+  }
+  .q-help { font-size: 12.5px; color: var(--text-muted); margin: 0 0 14px; word-break: keep-all; }
+
+  .opt {
+    display: flex; align-items: center; gap: 10px;
+    width: 100%; text-align: left;
+    padding: 13px 14px; margin-bottom: 8px;
+    border-radius: 14px;
+    border: 1.5px solid var(--border);
+    background: var(--card);
+    color: var(--text);
+    font-size: 14.5px; font-weight: 600;
+    font-family: inherit; cursor: pointer;
+    transition: all 0.12s ease;
+    word-break: keep-all;
+  }
+  .opt:active { transform: scale(0.99); }
+  .opt .tick {
+    width: 21px; height: 21px; flex-shrink: 0; border-radius: 7px;
+    border: 1.5px solid var(--border); display: flex;
+    align-items: center; justify-content: center;
+    font-size: 12px; color: transparent;
+  }
+  .opt.checked {
+    border-color: #C9A055;
+    background: linear-gradient(150deg, rgba(232,198,128,0.18), rgba(232,198,128,0.06));
+  }
+  .opt.checked .tick {
+    border-color: #C9A055; background: #C9A055; color: #22303F; font-weight: 900;
+  }
+  .opt .opt-sub { display: block; font-size: 11.5px; font-weight: 500; color: var(--text-muted); margin-top: 2px; }
+
+  .quiz-foot {
+    display: flex; gap: 8px; padding: 0 20px 20px;
+  }
+  .btn-ghost, .btn-solid {
+    flex: 1; padding: 14px; border-radius: 14px; font-size: 15px;
+    font-weight: 800; font-family: inherit; cursor: pointer; border: 0;
+  }
+  .btn-ghost { background: var(--surface-soft); color: var(--text-muted); border: 1px solid var(--border); flex: 0 0 96px; }
+  .btn-solid { background: #1D3557; color: #fff; }
+  .btn-solid:disabled { opacity: 0.35; }
+
+  /* ---------- result ---------- */
+  .result-top {
+    background: var(--hero-bg); color: #fff; padding: 24px 20px 22px; text-align: center;
+  }
+  .result-top .eyebrow {
+    font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; color: var(--gold); margin: 0 0 12px;
+  }
+  .ring { position: relative; width: 138px; height: 138px; margin: 0 auto 10px; }
+  .ring svg { transform: rotate(-90deg); }
+  .ring-num {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+  }
+  .ring-num b { font-size: 34px; font-weight: 800; line-height: 1; font-family: 'Hahmlet', serif; }
+  .ring-num span { font-size: 11px; color: var(--hero-muted); margin-top: 3px; }
+  .verdict { font-size: 16px; font-weight: 800; margin: 4px 0 4px; }
+  .verdict-sub { font-size: 12.5px; color: var(--hero-muted); margin: 0; word-break: keep-all; }
+
+  .chip-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font-size: 12.5px; font-weight: 700; padding: 7px 11px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface-soft); color: var(--text-muted);
+  }
+  .chip.gap { border-color: rgba(168, 100, 31, 0.4); background: var(--warn-bg); color: var(--warn); }
+  .chip.ok { border-color: rgba(47, 122, 92, 0.35); background: var(--good-bg); color: var(--good); }
+
+  .note-list { display: flex; flex-direction: column; gap: 8px; }
+  .note {
+    display: flex; gap: 9px; padding: 11px 13px; border-radius: 13px;
+    background: var(--surface-soft); font-size: 13px; line-height: 1.55;
+    word-break: keep-all;
+  }
+  .note .ic { flex-shrink: 0; }
+  .note b { font-weight: 800; }
+
+  .lp-say {
+    margin-top: 14px; padding: 14px 15px; border-radius: 16px;
+    background: linear-gradient(160deg, rgba(232,198,128,0.2), rgba(232,198,128,0.05));
+    border: 1px solid rgba(201,160,85,0.4);
+    font-size: 13.5px; line-height: 1.62; word-break: keep-all;
+  }
+  .lp-say .who {
+    display: flex; align-items: center; gap: 7px; margin-bottom: 6px;
+    font-size: 11.5px; font-weight: 800; color: #A8762C;
+  }
+  .disclaimer {
+    margin: 12px 0 0; font-size: 11.5px; color: var(--text-muted);
+    line-height: 1.55; word-break: keep-all;
+  }
+  .cta-stack { display: flex; flex-direction: column; gap: 8px; margin-top: 16px; }
+  .cta-form {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; padding: 15px 16px; border-radius: 14px;
+    background: linear-gradient(135deg, #E8C680, #C9A055);
+    color: #22303F; text-decoration: none; font-size: 15px; font-weight: 800;
+  }
+  .cta-call {
+    display: flex; align-items: center; justify-content: center; gap: 8px;
+    width: 100%; padding: 14px 16px; border-radius: 14px;
+    background: #1D3557; color: #fff;
+    border: 0; text-decoration: none;
+    font-size: 14.5px; font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===== 명함 ===== -->
+  <div class="screen active" id="screen-card">
+    <article class="namecard">
+      <header class="hero">
+        <p class="tagline" style="margin:0 auto 14px;font-size:14.5px;font-weight:600;color:#F3DFB3;max-width:300px;">"내 보장, 제대로 알고 계신가요? 함께 점검해 드릴게요"</p>
+        <div class="company-line">마이금융파트너 · 원주지점</div>
+        <div class="avatar-wrap">
+          <img class="avatar" src="profile_final2.jpg" alt="박미선 FC 프로필 사진">
+        </div>
+        <div class="name-row">
+          <h1 class="name">박미선</h1>
+          <span class="role">보험 FC</span>
+        </div>
+        <div class="code-badge">사원코드 MF00237</div>
+      </header>
+
+      <div class="actions">
+        <button class="check-btn" type="button" onclick="startQuiz()">
+          <span>🛡️</span>
+          <span>1분 보장 자가진단 하기</span>
+        </button>
+        <p class="check-sub">지금 가입한 보험만 확인하면 바로 결과를 알려드려요</p>
+        <a class="call-btn" href="tel:010-6414-4691">
+          <span>📞</span>
+          <span>전화 상담 연결 (010-6414-4691)</span>
+        </a>
+      </div>
+
+      <div class="body">
+        <div class="section-label">연락처 &amp; 소속</div>
+        <div class="info-list">
+          <div class="info-row">
+            <span class="info-key">휴대폰</span>
+            <span class="info-val" style="font-family:'JetBrains Mono',monospace;">010-6414-4691</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">이메일</span>
+            <span class="info-val">hjhjmom83@gmail.com</span>
+          </div>
+          <div class="info-row">
+            <span class="info-key">활동 지역</span>
+            <span class="info-val">강원특별자치도 원주시</span>
+          </div>
+        </div>
+
+        <div class="section-label">주요 상담·관리</div>
+        <div class="services">
+          <div class="srv-item tappable" onclick="startQuiz()">
+            <div class="srv-title">🛡️ 보장분석·리모델링</div>
+            <div class="srv-desc">중복·부족 보장 한눈에 정리</div>
+          </div>
+          <div class="srv-item">
+            <div class="srv-title">🏥 보험금 청구</div>
+            <div class="srv-desc">필요 서류 안내부터 접수까지</div>
+          </div>
+          <div class="srv-item">
+            <div class="srv-title">🚗 자동차·운전자</div>
+            <div class="srv-desc">만기 갱신 비교·맞춤 설계</div>
+          </div>
+          <div class="srv-item">
+            <div class="srv-title">💎 고액치료비 대비</div>
+            <div class="srv-desc">비급여·신의료기술 보장 설계</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <p class="site-foot">마이금융파트너 원주지점 · 박미선 FC</p>
+  </div>
+
+  <!-- ===== 자가진단 ===== -->
+  <div class="screen" id="screen-quiz">
+    <div class="quiz-card">
+      <div class="quiz-head">
+        <p class="eyebrow">박미선 FC · 보장 자가진단</p>
+        <h2 id="q-head-title">1분이면 끝나요</h2>
+        <p id="q-head-sub">가입한 보험만 골라 주시면 바로 결과를 보여드려요.</p>
+        <div class="progress"><i id="q-bar"></i></div>
+      </div>
+      <div class="quiz-body">
+        <div class="q-num" id="q-num">Q1 / 5</div>
+        <div class="q-title" id="q-title"></div>
+        <p class="q-help" id="q-help"></p>
+        <div id="q-options"></div>
+      </div>
+      <div class="quiz-foot">
+        <button class="btn-ghost" type="button" onclick="quizBack()">이전</button>
+        <button class="btn-solid" type="button" id="q-next" onclick="quizNext()">다음</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 결과 ===== -->
+  <div class="screen" id="screen-result">
+    <div class="quiz-card">
+      <div class="result-top">
+        <p class="eyebrow">보장 자가진단 결과</p>
+        <div class="ring">
+          <svg width="138" height="138" viewBox="0 0 138 138">
+            <circle cx="69" cy="69" r="60" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="11"/>
+            <circle id="ring-fill" cx="69" cy="69" r="60" fill="none" stroke="#E8C680" stroke-width="11"
+                    stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="377"
+                    style="transition: stroke-dashoffset 0.9s ease;"/>
+          </svg>
+          <div class="ring-num">
+            <b id="r-score">0</b>
+            <span>점 / 100</span>
+          </div>
+        </div>
+        <p class="verdict" id="r-verdict"></p>
+        <p class="verdict-sub" id="r-verdict-sub"></p>
+      </div>
+
+      <div class="quiz-body">
+        <div class="section-label">보완이 필요한 보장</div>
+        <div class="chip-row" id="r-gaps"></div>
+
+        <div class="section-label">이미 갖추신 보장</div>
+        <div class="chip-row" id="r-have"></div>
+
+        <div class="section-label">왜 필요한지</div>
+        <div class="note-list" id="r-notes"></div>
+
+        <div class="lp-say">
+          <div class="who"><span>🪪</span><span>박미선 FC 한마디</span></div>
+          <div id="r-say"></div>
+        </div>
+
+        <p class="disclaimer" id="r-disclaimer">
+          이 진단은 가입 여부로만 본 간단 점검이에요. 실제 보장 금액·갱신 조건은 증권을 봐야 정확합니다.
+        </p>
+
+        <div class="cta-stack">
+          <a class="cta-form" id="r-form" href="https://docs.google.com/forms/d/e/1FAIpQLSeHiv74T9NAbroTZBfNBksE2ZCTfek-cSDvqCPlVpnYz6vKjQ/viewform">
+            📝 10초 간편 문의하기 (진단 결과 자동 첨부)
+          </a>
+          <a class="cta-call" href="tel:010-6414-4691">📞 지금 바로 박미선 FC에게 전화</a>
+          <div id="r-sms-box" style="padding:12px 14px;border-radius:12px;background:var(--surface-soft);border:1px solid var(--border);font-size:12.5px;line-height:1.55;color:var(--text-muted);user-select:text;-webkit-user-select:text;">
+            <div style="font-weight:800;color:var(--text);margin-bottom:4px;">💬 카톡·문자로 문의하시려면 아래 내용을 길게 눌러 복사해 010-6414-4691로 보내 주세요</div>
+            <div id="r-sms-text" style="white-space:pre-line;user-select:all;-webkit-user-select:all;"></div>
+          </div>
+          <button class="btn-ghost" type="button" onclick="backToCard()" style="width:100%;flex:none;">명함으로 돌아가기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+/* ====== 구글폼 (상담 신청) ====== */
+var FORM_BASE = "https://docs.google.com/forms/d/e/1FAIpQLSeHiv74T9NAbroTZBfNBksE2ZCTfek-cSDvqCPlVpnYz6vKjQ/viewform";
+var ENTRY = { age: "3bef845e", summary: "63f096e6" };
+
+/* ====== 문항 정의 ====== */
+var QUESTIONS = [
+  {
+    id: "age",
+    title: "연령대를 알려 주세요",
+    help: "연령대에 따라 준비해야 할 보장이 달라요.",
+    multi: false,
+    options: [
+      { v: "20대 이하", l: "20대 이하" },
+      { v: "30대", l: "30대" },
+      { v: "40대", l: "40대" },
+      { v: "50대", l: "50대" },
+      { v: "60대 이상", l: "60대 이상" }
+    ]
+  },
+  {
+    id: "have",
+    title: "지금 가입한 보험이 있나요?",
+    help: "있는 것만 모두 골라 주세요. 여러 개 고르실 수 있어요.",
+    multi: true,
+    options: [
+      { v: "실손", l: "실손의료비", s: "병원비 기본" },
+      { v: "암", l: "암보험", s: "진단비·치료비" },
+      { v: "수술입원", l: "수술·입원비", s: "비급여·간병비 보완" },
+      { v: "상해", l: "상해·후유장애", s: "사고 뒤 장해급여" },
+      { v: "운전자", l: "운전자보험", s: "형사합의금·벌금" },
+      { v: "간병치매", l: "간병·치매", s: "요양·치매 진단비" },
+      { v: "연금", l: "연금·저축성", s: "노후 생활비" },
+      { v: "unknown", l: "잘 모르겠어요", s: "증권 확인이 먼저예요" }
+    ]
+  },
+  {
+    id: "premium",
+    title: "한 달 보험료는 어느 정도인가요?",
+    help: "대략만 골라 주셔도 돼요.",
+    multi: false,
+    options: [
+      { v: "10만 미만", l: "10만 원 미만" },
+      { v: "10~20만", l: "10~20만 원" },
+      { v: "20~30만", l: "20~30만 원" },
+      { v: "30만 이상", l: "30만 원 이상" },
+      { v: "모름", l: "잘 모르겠어요" }
+    ]
+  },
+  {
+    id: "worry",
+    title: "가장 걱정되는 건 무엇인가요?",
+    help: "하나만 골라 주세요.",
+    multi: false,
+    options: [
+      { v: "큰병", l: "큰 병 (암·뇌·심장)" },
+      { v: "간병", l: "간병·치매" },
+      { v: "사고", l: "사고·교통사고" },
+      { v: "노후", l: "노후 생활비" },
+      { v: "자녀", l: "자녀 교육·결혼" },
+      { v: "모름", l: "딱히 모르겠어요" }
+    ]
+  },
+  {
+    id: "know",
+    title: "내 보장 내용을 알고 계신가요?",
+    help: "솔직하게 골라 주세요. 점검 방향이 달라져요.",
+    multi: false,
+    options: [
+      { v: "잘앎", l: "잘 알고 있어요" },
+      { v: "대충", l: "대충만 알아요" },
+      { v: "모름", l: "거의 몰라요" }
+    ]
+  }
+];
+
+/* 항목별 설명 */
+var WHY = {
+  "실손": { n: "실손의료비", t: "병원비의 기본이에요. 4세대 실손은 내가 낸 보험료만큼만 돌려받는 구조라, 이미 있으시면 갈아탈지 비교해 볼 가치가 있어요." },
+  "암": { n: "암보험", t: "치료비만이 아니라 치료하는 동안 벌이가 끊기는 게 더 큰 부담이에요. 진단비와 치료비를 같이 보셔야 해요." },
+  "수술입원": { n: "수술·입원비", t: "실손이 채워 주지 못하는 비급여·간병비 구멍을 메워 주는 역할이에요." },
+  "상해": { n: "상해·후유장애", t: "사고 뒤에 남는 후유장애는 실손으로 받을 수 없어요. 장해급여가 따로 있어야 해요." },
+  "운전자": { n: "운전자보험", t: "형사합의금·벌금은 자동차보험에서 나오지 않아요. 운전하신다면 꼭 따로 챙기셔야 해요." },
+  "간병치매": { n: "간병·치매", t: "요양등급을 받으면 한 달에 100만 원 넘게 나가는 경우가 많아요. 60대 전에 준비하실수록 유리해요." },
+  "연금": { n: "연금·저축성", t: "노후 생활비는 늦게 시작할수록 매달 받는 금액이 줄어요." }
+};
+
+var WORRY_SAY = {
+  "큰병": "암·뇌·심장은 한 번 걸리면 치료비보다 '일을 못 하는 기간의 생활비'가 더 크게 나가요. 그래서 진단비 하나보다 치료비·생활비를 함께 보는 게 좋아요.",
+  "간병": "간병은 보험으로 미리 준비하지 않으면 전부 현금으로 나갑니다. 간병인 하루 단가만 봐도 준비가 필요하다는 걸 바로 아실 거예요.",
+  "사고": "운전자보험과 상해후유장애는 자동차보험과 하는 일이 달라서 따로 봐야 해요. 둘 중 하나만 있는 분들이 정말 많으세요.",
+  "노후": "연금은 시작이 늦을수록 손해예요. 지금 납입 가능한 금액부터 확인해서 무리 없는 선에서 시작하는 게 좋아요.",
+  "자녀": "자녀 보장보다 부모 보장을 먼저 보는 편이에요. 아이 보험료를 조금 줄여서 부모님 핵심 보장에 넣는 경우가 많아요.",
+  "모름": "그게 가장 흔한 답이에요. 증권 한 장이면 10분 안에 정리되니까 걱정 마세요."
+};
+
+var answers = { age: null, have: [], premium: null, worry: null, know: null };
+var qIndex = 0;
+
+function show(id) {
+  var all = document.querySelectorAll(".screen");
+  for (var i = 0; i < all.length; i++) all[i].classList.remove("active");
+  document.getElementById(id).classList.add("active");
+  window.scrollTo(0, 0);
+}
+
+function startQuiz() {
+  qIndex = 0;
+  renderQuestion();
+  show("screen-quiz");
+}
+
+function backToCard() {
+  show("screen-card");
+  window.scrollTo(0, 0);
+}
+
+function renderQuestion() {
+  var q = QUESTIONS[qIndex];
+  document.getElementById("q-num").textContent = "Q" + (qIndex + 1) + " / " + QUESTIONS.length;
+  document.getElementById("q-title").textContent = q.title;
+  document.getElementById("q-help").textContent = q.help;
+  document.getElementById("q-bar").style.width = ((qIndex) / QUESTIONS.length * 100) + "%";
+
+  var headTitle = document.getElementById("q-head-title");
+  var headSub = document.getElementById("q-head-sub");
+  if (qIndex === 0) {
+    headTitle.textContent = "1분이면 끝나요";
+    headSub.textContent = "가입한 보험만 골라 주시면 바로 결과를 보여드려요.";
+  } else {
+    headTitle.textContent = "거의 다 왔어요";
+    headSub.textContent = "답변은 저장되지 않으니 편하게 골라 주세요.";
+  }
+
+  var box = document.getElementById("q-options");
+  box.innerHTML = "";
+  var cur = answers[q.id];
+  q.options.forEach(function (o) {
+    var checked = q.multi ? (cur || []).indexOf(o.v) >= 0 : cur === o.v;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "opt" + (checked ? " checked" : "");
+    btn.dataset.v = o.v;
+    var inner = '<span class="tick">✓</span><span><span>' + o.l + '</span>';
+    if (o.s) inner += '<span class="opt-sub">' + o.s + '</span>';
+    inner += "</span>";
+    btn.innerHTML = inner;
+    btn.onclick = function () { pick(q, o.v, btn); };
+    box.appendChild(btn);
+  });
+
+  updateNext();
+}
+
+function pick(q, v, btn) {
+  if (q.multi) {
+    var arr = answers[q.id] || [];
+    var i = arr.indexOf(v);
+    if (v === "unknown") {
+      arr = arr.indexOf("unknown") >= 0 ? [] : ["unknown"];
+    } else {
+      arr = arr.filter(function (x) { return x !== "unknown"; });
+      if (i >= 0) arr.splice(arr.indexOf(v), 1); else arr.push(v);
+    }
+    answers[q.id] = arr;
+    var opts = document.querySelectorAll("#q-options .opt");
+    for (var k = 0; k < opts.length; k++) {
+      opts[k].classList.toggle("checked", arr.indexOf(opts[k].dataset.v) >= 0);
+    }
+  } else {
+    answers[q.id] = v;
+    var all = document.querySelectorAll("#q-options .opt");
+    for (var j = 0; j < all.length; j++) all[j].classList.remove("checked");
+    btn.classList.add("checked");
+  }
+  updateNext();
+  if (!q.multi) {
+    setTimeout(function () {
+      if (qIndex < QUESTIONS.length - 1) { qIndex++; renderQuestion(); }
+      else { finish(); }
+    }, 160);
+  }
+}
+
+function updateNext() {
+  var q = QUESTIONS[qIndex];
+  var cur = answers[q.id];
+  var ok = q.multi ? (cur && cur.length > 0) : !!cur;
+  var btn = document.getElementById("q-next");
+  btn.disabled = !ok;
+  btn.textContent = (qIndex === QUESTIONS.length - 1) ? "결과 보기" : "다음";
+}
+
+function quizNext() {
+  if (qIndex < QUESTIONS.length - 1) { qIndex++; renderQuestion(); }
+  else finish();
+}
+
+function quizBack() {
+  if (qIndex === 0) { backToCard(); return; }
+  qIndex--; renderQuestion();
+}
+
+/* ====== 결과 계산 ====== */
+function finish() {
+  var have = (answers.have || []).slice();
+  var unknown = have.indexOf("unknown") >= 0;
+  var age = answers.age || "";
+  var senior = (age === "50대" || age === "60대 이상");
+
+  var required = ["실손", "암", "수술입원", "상해"];
+  var recommended = ["운전자"];
+  if (senior) recommended = ["운전자", "간병치매"];
+
+  var gaps = [], owns = [];
+
+  required.forEach(function (k) {
+    if (have.indexOf(k) >= 0) owns.push(k); else gaps.push(k);
+  });
+  recommended.forEach(function (k) {
+    if (have.indexOf(k) >= 0) { if (owns.indexOf(k) < 0) owns.push(k); }
+    else gaps.push(k);
+  });
+  if (have.indexOf("간병치매") >= 0 && owns.indexOf("간병치매") < 0) owns.push("간병치매");
+  if (have.indexOf("연금") >= 0 && owns.indexOf("연금") < 0) owns.push("연금");
+
+  var score = 100;
+  score -= gaps.filter(function (k) { return required.indexOf(k) >= 0; }).length * 15;
+  score -= gaps.filter(function (k) { return recommended.indexOf(k) >= 0; }).length * 6;
+  if (unknown) score -= 10;
+  if (answers.premium === "30만 이상") score -= 6;
+  if (answers.premium === "모름") score -= 4;
+  if (answers.know === "모름") score -= 8;
+  else if (answers.know === "대충") score -= 3;
+  if (answers.worry === "간병" && have.indexOf("간병치매") < 0) score -= 4;
+  if (score < 20) score = 20;
+  if (score > 100) score = 100;
+  score = Math.round(score);
+
+  var verdict, verdictSub;
+  if (score >= 85) { verdict = "아주 잘 갖추셨어요"; verdictSub = "핵심 보장은 거의 다 있으세요. 이제 금액과 갱신 조건만 다듬으면 됩니다."; }
+  else if (score >= 65) { verdict = "핵심은 있지만 빈 곳이 있어요"; verdictSub = "한두 군데만 채우면 훨씬 든든해져요."; }
+  else if (score >= 45) { verdict = "몇 군데가 크게 비어 있어요"; verdictSub = "지금은 큰 지출이 생기면 고스란히 본인 부담이에요."; }
+  else { verdict = "점검이 꼭 필요해요"; verdictSub = "지금 상태로는 예상치 못한 병원비를 그대로 떠안게 됩니다."; }
+
+  document.getElementById("r-score").textContent = score;
+  document.getElementById("r-verdict").textContent = verdict;
+  document.getElementById("r-verdict-sub").textContent = verdictSub;
+  var ring = document.getElementById("ring-fill");
+  var len = 2 * Math.PI * 60;
+  ring.setAttribute("stroke-dasharray", len.toFixed(1));
+  ring.setAttribute("stroke-dashoffset", len.toFixed(1));
+  setTimeout(function () {
+    ring.setAttribute("stroke-dashoffset", (len * (1 - score / 100)).toFixed(1));
+  }, 60);
+
+  var gapBox = document.getElementById("r-gaps");
+  gapBox.innerHTML = "";
+  if (gaps.length === 0 && !unknown) {
+    gapBox.innerHTML = '<span class="chip ok">부족한 핵심 보장 없음</span>';
+  } else {
+    if (unknown) gapBox.innerHTML += '<span class="chip gap">가입 내역 확인 필요</span>';
+    gaps.forEach(function (k) {
+      var s = document.createElement("span");
+      s.className = "chip gap";
+      s.textContent = WHY[k] ? WHY[k].n : k;
+      gapBox.appendChild(s);
+    });
+  }
+
+  var haveBox = document.getElementById("r-have");
+  haveBox.innerHTML = "";
+  if (owns.length === 0) {
+    haveBox.innerHTML = '<span class="chip">아직 확인된 보장이 없어요</span>';
+  } else {
+    owns.forEach(function (k) {
+      var s = document.createElement("span");
+      s.className = "chip ok";
+      s.textContent = WHY[k] ? WHY[k].n : k;
+      haveBox.appendChild(s);
+    });
+  }
+
+  var noteBox = document.getElementById("r-notes");
+  noteBox.innerHTML = "";
+  var notes = [];
+  gaps.slice(0, 3).forEach(function (k) {
+    if (WHY[k]) notes.push({ ic: "⚠️", b: WHY[k].n, t: WHY[k].t });
+  });
+  if (unknown) notes.push({ ic: "🔍", b: "가입 내역", t: "어떤 보험이 들어 있는지 모르시면, 증권 한 장으로 전부 정리해 드릴 수 있어요." });
+  if (answers.premium === "30만 이상" && gaps.length > 0) notes.push({ ic: "💸", b: "보험료 점검", t: "지금 내시는 보험료에 비해 핵심 보장이 비어 있다면, 같은 돈으로 더 알찬 구성이 가능해요." });
+  if (notes.length === 0) notes.push({ ic: "✅", b: "잘 갖추셨어요", t: "지금 보장을 유지하면서 금액과 갱신 조건만 다듬어 보면 좋아요." });
+  notes.forEach(function (n) {
+    var d = document.createElement("div");
+    d.className = "note";
+    d.innerHTML = '<span class="ic">' + n.ic + '</span><span><b>' + n.b + '</b> — ' + n.t + '</span>';
+    noteBox.appendChild(d);
+  });
+
+  var say = WORRY_SAY[answers.worry] || WORRY_SAY["모름"];
+  if (senior && have.indexOf("간병치매") < 0) {
+    say += " 그리고 지금 연령대라면 간병·치매 준비를 한 번은 꼭 확인해 보시길 권해요.";
+  }
+  document.getElementById("r-say").textContent = say;
+
+  var msgText = "[보장 자가진단 문의]\n"
+    + "• 진단 점수: " + score + "점\n"
+    + "• 보완 필요: " + (gaps.length ? gaps.map(function (k) { return WHY[k] ? WHY[k].n : k; }).join(", ") : "없음") + "\n"
+    + "• 연령대/보험료: " + age + " / " + (answers.premium || "-") + "\n"
+    + "보장분석 상담 문의드립니다!";
+  document.getElementById("r-sms-text").textContent = msgText;
+
+  show("screen-result");
+}
+</script>
+</body>
+</html>
